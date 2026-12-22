@@ -1,0 +1,41 @@
+FlyGround Noncommercial License 1.0
+
+Copyright (c) 2026 FlyGround rights holders. All rights reserved except as
+granted below. This is a source-available license.
+
+1. Permission. The rights holders grant you a worldwide, royalty-free,
+nonexclusive license to study, run, copy, modify and distribute this software
+and your changes for noncommercial purposes only. This includes personal
+local use, private noncommercial self-hosting, experiments, free forks and
+contributions. You may publish source and binaries under these terms.
+
+2. Reserved uses. Commercial use and operating or offering the software as
+a publicly accessible service, even free of charge, require separate prior
+written permission from the rights holders. Commercial use includes use in
+a business, paid instruction or flight training, advertising-supported
+services, resale, paid hosting and integrating the software into a commercial
+product. Sharing a source repository or a download is not operating a service.
+An account on the official hosted service grants no commercial rights in
+this code. Use of that service is governed by its own terms.
+
+3. Distribution. Include this license and the applicable copyright and
+attribution notices with all copies. Clearly identify modifications.
+Distribute the covered software and modifications under these same terms.
+Do not imply endorsement or use FlyGround marks to identify your own
+service. No trademark license is granted except for factual attribution.
+
+4. Scope. These terms apply only to material the rights holders may license.
+Third-party software, data, fonts, model weights, previously released CC0
+geometry and other separately licensed material retain their own terms.
+Prior grants, including GPL grants on earlier releases, remain unaffected.
+You retain rights in your own input and output. Obtain appropriate rights
+for any content you use or distribute. Statutory exceptions remain intact.
+
+5. Termination and warranty. Your rights under this license end if you
+breach it. To the fullest extent permitted by law the software is supplied
+as is, without any warranty, including merchantability, fitness for a
+particular purpose or noninfringement. The authors and rights holders are
+not liable for damages arising from its use.
+
+For permissions, contact the project maintainers through the FlyGround-Drone
+organization on GitHub. Do not include private information in public issues.

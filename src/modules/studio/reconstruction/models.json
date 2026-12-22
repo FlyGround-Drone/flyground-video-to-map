@@ -1,0 +1,18 @@
+{
+  "repo": "SylvJalb/flyground-da3-web",
+  "revision": "c96c9174bcc01fee9def2a11df432734be630f8c",
+  "small": {
+    "edge": 392,
+    "bytes": 53099278,
+    "sha256": "9b46879982d843177664d4d8fa089cc88cd92e586e870144a87f0830a371ab5b",
+    "upstream": "depth-anything/DA3-SMALL/resolve/e08cab65ca0ec38e7826075418411ab90cab4da3/model.safetensors",
+    "sourceBytes": 137248940
+  },
+  "base": {
+    "edge": 504,
+    "bytes": 206987871,
+    "sha256": "e68592d2e7583e2f1382f9df83d5eb42a397e40d076bf12e58b72ea4ffee1d3c",
+    "upstream": "depth-anything/DA3-BASE/resolve/f4a6c9b3c95e41c82048423d3493a81ec3fa810e/model.safetensors",
+    "sourceBytes": 541518028
+  }
+}

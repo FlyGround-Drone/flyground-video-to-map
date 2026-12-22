@@ -1,0 +1,23 @@
+{
+  "video": [
+    "scripts/build-video.mjs",
+    "scripts/reconstruction/base.json.gz",
+    "scripts/reconstruction/small.json.gz",
+    "src/components/studio/scan-review.tsx",
+    "src/components/studio/scan-view.tsx",
+    "src/components/studio/video.tsx",
+    "src/modules/studio/reconstruction/assemble.ts",
+    "src/modules/studio/reconstruction/encode.ts",
+    "src/modules/studio/reconstruction/geometry.ts",
+    "src/modules/studio/reconstruction/model.ts",
+    "src/modules/studio/reconstruction/models.json",
+    "src/modules/studio/reconstruction/profiles.ts",
+    "src/modules/studio/reconstruction/review.ts",
+    "src/modules/studio/reconstruction/scan.worker.ts",
+    "src/modules/studio/reconstruction/selection.ts",
+    "src/modules/studio/reconstruction/splat-js.d.ts",
+    "src/modules/studio/reconstruction/training.ts",
+    "src/modules/studio/reconstruction/weights.ts",
+    "src/modules/studio/video.ts"
+  ]
+}

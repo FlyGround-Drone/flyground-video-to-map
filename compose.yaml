@@ -1,0 +1,10 @@
+services:
+  flyground-video-to-map:
+    build: .
+    ports:
+      - "127.0.0.1:3202:3000"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000').then(r=>process.exit(r.ok?0:1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 20

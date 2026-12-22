@@ -1,0 +1,52 @@
+name: Validate FlyGround
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+permissions:
+  contents: read
+concurrency:
+  group: flyground-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - name: Record contributor assent
+        if: github.event_name == 'pull_request'
+        run: |
+          node -e 'const {pull_request: pr} = require(process.env.GITHUB_EVENT_PATH)
+            if (!/^- \[x\] I agree to FlyGround contributor terms v1 in CONTRIBUTOR-TERMS\.md and am authorized to grant those rights\.$/im.test(pr.body ?? "")) throw Error("Read CONTRIBUTOR-TERMS.md and confirm your agreement in the PR.")'
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npx --yes npm@11.6.0 ci --include=dev
+      - run: npm run check
+      - run: npm audit --omit=dev
+      - run: npm run licenses
+      - run: docker compose up --build --wait
+      - run: npx playwright install --with-deps chrome
+      - run: npm run test:browser
+        env:
+          TEST_CONTAINER: '1'
+      - if: failure()
+        run: docker compose logs
+      - if: always()
+        run: docker compose down
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: validation
+          path: |
+            build/reports
+            test-results
+            docs/dependencies.json
+          retention-days: 7
