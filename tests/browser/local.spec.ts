@@ -17,6 +17,6 @@ test("local workspace", async ({ page, baseURL }, info) => {
     const response = await page.request.get("/studio/" + asset);
     expect(response.ok()).toBe(true);
   }
-  if (process.env.CAPTURE_DOCS) await page.screenshot({path: "docs/" + info.project.name + ".png"});
+  if (process.env.CAPTURE_DOCS && info.project.name === "touch") await page.screenshot({path: "docs/" + info.project.name + ".png"});
   expect(unexpected).toEqual([]);
 });

@@ -63,7 +63,7 @@
   "studio_collisionOn": "Les surfaces validées sont actives en vol.",
   "studio_collisionOff": "Les surfaces filmées restent traversables tant que tu ne les valides pas dans Collisions.",
   "studio_noSurface": "Aucune surface fiable détectée. Ajoute les obstacles dans l’éditeur.",
-  "studio_unsupported": "Cet appareil ne peut pas reconstruire une vidéo ici. Ouvre l’éditeur pour importer un scan existant ou construire une map.",
+  "studio_unsupported": "Cet appareil ne peut pas reconstruire de vidéo ici. Essayez un navigateur sur ordinateur avec WebGPU et l’accélération matérielle activés.",
   "studio_checking": "Vérification de ton appareil…",
   "studio_startTime": "Début (s)",
   "studio_duration": "Durée (s)",

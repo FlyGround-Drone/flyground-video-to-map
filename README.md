@@ -45,6 +45,10 @@ npm run test:browser
 
 [Simulator](https://github.com/FlyGround-Drone/flyground-app) · [3D editor](https://github.com/FlyGround-Drone/flyground-map-editor) · [Video to map](https://github.com/FlyGround-Drone/flyground-video-to-map)
 
+### Verify a reconstruction
+
+With a working WebGPU browser and an authorized video, run `npm run build:worker`. Place the verified model file in `.cache/da3-weights/small.onnx` for Quick or `base.onnx` for Balanced. Match its digest against `models.json`. Run `SCAN_PROFILE=quick node scripts/reconstruction/browser.mjs /path/to/clip.mp4`. The loopback harness reads the clip and weights from disk. It reports preview count, splats, triangles and elapsed time. The Linux harness accepts `SCAN_TEST_VULKAN=1` when the local driver supports Vulkan.
+
 ## License
 
 [Source-available for noncommercial use](LICENSE). Commercial use and public hosting require prior written permission. Third-party components retain their [own terms](THIRD_PARTY_NOTICES.md). Use only media you have the right to process and share.

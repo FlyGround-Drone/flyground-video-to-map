@@ -63,7 +63,7 @@
   "studio_collisionOn": "Las superficies aprobadas están activas en vuelo.",
   "studio_collisionOff": "Podrás atravesar las superficies grabadas hasta que las apruebes en Colisiones.",
   "studio_noSurface": "No se detectaron superficies fiables. Añade los obstáculos en el editor.",
-  "studio_unsupported": "Este dispositivo no puede reconstruir un vídeo aquí. Abre el editor para importar un escaneo o crear un mapa.",
+  "studio_unsupported": "Este dispositivo no puede reconstruir el vídeo aquí. Prueba un navegador de escritorio con WebGPU y la aceleración de hardware activada.",
   "studio_checking": "Comprobando tu dispositivo…",
   "studio_startTime": "Inicio (s)",
   "studio_duration": "Duración (s)",

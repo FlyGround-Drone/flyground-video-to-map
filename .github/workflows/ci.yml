@@ -33,7 +33,8 @@ jobs:
       - run: npm audit --omit=dev
       - run: npm run licenses
       - run: docker compose up --build --wait
-      - run: npx playwright install --with-deps chrome
+      - name: Check Chrome availability
+        run: google-chrome --version || npx playwright install --with-deps chrome
       - run: npm run test:browser
         env:
           TEST_CONTAINER: '1'

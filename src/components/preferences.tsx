@@ -28,7 +28,6 @@ export function PreferencesProvider({ children, initial }: {
   return <NextIntlClientProvider locale={locale} messages={messages} timeZone="UTC">
     <Preferences.Provider value={{ select, busy, error }}>
       {children}
-      <LanguageMenu />
     </Preferences.Provider>
   </NextIntlClientProvider>;
 }

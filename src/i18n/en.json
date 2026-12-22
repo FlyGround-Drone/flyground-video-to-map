@@ -63,7 +63,7 @@
   "studio_collisionOn": "Approved surfaces are active for flight.",
   "studio_collisionOff": "Scanned surfaces have no effect on flight until you approve them under Collisions.",
   "studio_noSurface": "No reliable surfaces found. Add obstacles in the editor.",
-  "studio_unsupported": "This device can’t reconstruct a video here. Open the editor to import an existing scan or build a map.",
+  "studio_unsupported": "This device can’t reconstruct video here. Try a desktop browser with WebGPU and hardware acceleration enabled.",
   "studio_checking": "Checking your device…",
   "studio_startTime": "Start (s)",
   "studio_duration": "Duration (s)",
