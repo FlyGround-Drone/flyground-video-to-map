@@ -1,1 +1,1 @@
-export type DocumentMetadata = { synced?: boolean };
+export * from "@flyground/editor/platform/metadata";

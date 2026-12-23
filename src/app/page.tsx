@@ -2,10 +2,10 @@
 import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 import { Trash2 } from "lucide-react";
-import { Brand } from "@/components/brand";
+import { Brand } from "@flyground/editor/components/brand";
 import { LanguageMenu } from "@/components/preferences";
-import { useWords } from "@/components/studio/words";
-import { backup, drafts, remember, type Draft } from "@/modules/studio/document";
+import { useWords } from "@flyground/editor/components/studio/words";
+import { backup, drafts, remember, type Draft } from "@flyground/editor/modules/studio/document";
 const Video = dynamic(() => import("@/components/studio/video"), { ssr: false });
 const Review = dynamic(() => import("@/components/studio/scan-review"), { ssr: false });
 

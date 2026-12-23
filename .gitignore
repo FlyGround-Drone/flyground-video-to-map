@@ -22,3 +22,6 @@ devenv.local.yaml
 *.pem
 *.key
 .DS_Store
+
+# Pinned upstream sources installed by npm run upstream
+/packages/

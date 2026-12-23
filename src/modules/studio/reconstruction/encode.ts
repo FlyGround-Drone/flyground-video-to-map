@@ -1,4 +1,4 @@
-import { validateSplatBytes } from "../../maps/schema";
+import { validateSplatBytes } from "@flyground/editor/modules/maps/schema";
 
 const byte = (n: number) => Math.max(0, Math.min(255, Math.round(n)));
 const sigmoid = (n: number) => 1 / (1 + Math.exp(-n));

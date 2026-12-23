@@ -2,12 +2,12 @@ import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import { ArrowLeft, ArrowRight, Download, Film, MoveRight, ShieldCheck } from "lucide-react";
 import { blank, remember, type Draft } from "@/modules/studio/drafts";
-import { videoCapable, inspectClip, reconstruct } from "@/modules/studio/video";
-import type { Sample } from "@/modules/studio/reconstruction/selection";
-import type { Plan, Result, Quality, ScanMessage } from "@/modules/studio/reconstruction/profiles";
-import { cacheName, cacheKey } from "@/modules/studio/reconstruction/profiles";
-import models from "@/modules/studio/reconstruction/models.json";
-import { useWords, type Word } from "./words";
+import { videoCapable, inspectClip, reconstruct } from "../../modules/studio/video";
+import type { Sample } from "../../modules/studio/reconstruction/selection";
+import type { Plan, Result, Quality, ScanMessage } from "../../modules/studio/reconstruction/profiles";
+import { cacheName, cacheKey } from "../../modules/studio/reconstruction/profiles";
+import models from "../../modules/studio/reconstruction/models.json";
+import { useWords, type Word } from "@flyground/editor/components/studio/words";
 
 const Preview = dynamic(() => import("./scan-view"), { ssr: false });
 type Progress = Extract<ScanMessage, { kind: "progress" }>;

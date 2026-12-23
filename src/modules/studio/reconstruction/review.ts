@@ -1,7 +1,7 @@
 import { Triangle, Vector3 } from "three";
-import { transformPoint } from "../../maps/geometry";
-import type { CollisionMesh, MapTransform, Vec3 } from "../../maps/contracts";
-import type { Draft } from "../drafts";
+import { transformPoint } from "@flyground/editor/modules/maps/geometry";
+import type { CollisionMesh, MapTransform, Vec3 } from "@flyground/editor/modules/maps/contracts";
+import type { Draft } from "@/modules/studio/drafts";
 
 export const distance = (a: Vec3, b: Vec3) => Math.hypot(a.x - b.x, a.y - b.y, a.z - b.z);
 export function eraseArea(mesh: CollisionMesh, point: Vec3, radius: number) {

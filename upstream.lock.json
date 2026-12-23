@@ -1,30 +1,13 @@
 {
   "flyground-map-editor": {
-    "commit": "700af98baa441d5800d8ad733f11bc5c1645c288",
+    "commit": "97d138f164c31b469afd93136ea810aae552987b",
     "groups": [
-      "formats"
+      "formats",
+      "ui",
+      "local",
+      "standalone"
     ],
-    "files": {
-      "src/components/studio/fields.tsx": "b441aedd32f66cc1a1a2a5558f4486290277f6f92191a95a656fc7d9c89558c4",
-      "src/components/studio/flight.ts": "cf97ba03eb1432dd13661b4e50ec9f179c8efec86a60e82a9caa60ebef06f73b",
-      "src/components/studio/studio.css": "c1a430e8b065c8535e96235a5fc22faba31e34a7c563f9b9d5d541f36c2d950b",
-      "src/components/studio/words.ts": "eaab328ca0e9f55b96f8bec9082fe6d4c0ee975cb4f8a533c698296bf12ac4d9",
-      "src/lib/download.ts": "db62b0d98f0a6522649a78dc65ee2c5099aa678d9116c598e5ccb7e7cb7352d7",
-      "src/modules/catalog/fetch.ts": "c8983f56db9455f5874005515adebe9587af452f9d236e3a99cc92e4f7123a6d",
-      "src/modules/drones/model.ts": "587993589635927aca90e45964417ea76ad2e90b759bd6a16988b5db849e55db",
-      "src/modules/maps/assets.ts": "637c543fea68ba6af70c12e761cf415d02aa82de2a1e8083c4f7c827097eac78",
-      "src/modules/maps/contracts.ts": "67fe6f22edb46d04121d1197cd7ebba0c3e8e477f5c9037ec1264b7b1862899c",
-      "src/modules/maps/geometry.ts": "3325de69cbbed810f043a8cfda5215be16db0a17139c990549c38a506cb03277",
-      "src/modules/maps/model.ts": "ed8cb946cfd9c134fd67990882c9d7bf12a1c89169420832bc51e0582e98b0aa",
-      "src/modules/maps/scan.ts": "74f6d17ecb5aea1b98c94fd72dd5834ac91146447a73386ac6a64afb518fee57",
-      "src/modules/maps/schema.ts": "ea0bbd24c148865fc9b560286f272193bff7eacf5f0d120db9771dabf88837be",
-      "src/modules/render/spark-scene.tsx": "341fbfd27adc37bfe9816da34950e17274e3ea95e8c5d38253a63d2587bf4b30",
-      "src/modules/sim/math.ts": "cd6cefa652b34c6e7f2107a42285b16473b71c11545942dee1ebc91b45a6d371",
-      "src/modules/studio/document.ts": "b96ad225e13d5ad92fb9258c3e424519cbb59f04e05776d08a90a00be610c9bb",
-      "src/modules/studio/ground.ts": "bdc7fe56cb092a618332a594de2f6b7373acba4e5f5d19684f50fc6cd389b7f1",
-      "src/modules/studio/library.ts": "73fa6166db03ed4d229acf91528c98c90584b53c6dfc798aedc3bc77e6e63d5f",
-      "src/modules/studio/project.ts": "1d717d4905df3086542c14052e2a08638545cbf9197c045c3a6c06f1aaaca2c0",
-      "src/modules/studio/race.ts": "db7bd65cdd12d807d6b100b7e64bfc20daee220f41dc3c4078e376f26ed80e79"
-    }
+    "sha256": "3c78963c356770dee00aaabdfd5f5be4ad3339c2778c6e0f476cdcd35f927c09",
+    "archive": "acb26a59df7077fe92541314da18a814fbe7ea5011430d632982d1715e960bb6"
   }
 }

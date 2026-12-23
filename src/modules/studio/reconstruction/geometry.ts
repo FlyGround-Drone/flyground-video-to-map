@@ -2,7 +2,7 @@ import { Matrix3, Vector3 } from "three";
 import type { Camera, CloudPoint, Frame, Reconstruction } from "splat.js";
 import type { Prediction } from "./model";
 import type { Plan, Surface } from "./profiles";
-import { MAX_TRIANGLES, meshSchema } from "../../maps/schema";
+import { MAX_TRIANGLES, meshSchema } from "@flyground/editor/modules/maps/schema";
 
 const median = (values: number[]) => values.sort((a, b) => a - b)[values.length >> 1];
 const vec = (v: number[]) => new Vector3().fromArray(v);

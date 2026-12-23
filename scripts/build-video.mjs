@@ -1,11 +1,12 @@
+import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
 import { mkdir, copyFile } from "node:fs/promises";
 await mkdir("public/studio", { recursive: true });
 for (const variant of ["small", "base"])
-  await copyFile("scripts/reconstruction/" + variant + ".json.gz", "public/studio/" + variant + ".layout");
+  await copyFile(new URL("./reconstruction/" + variant + ".json.gz", import.meta.url), "public/studio/" + variant + ".layout");
 await build({
   entryPoints: {
-    reconstruction: "src/modules/studio/reconstruction/scan.worker.ts",
+    reconstruction: fileURLToPath(new URL("../src/modules/studio/reconstruction/scan.worker.ts", import.meta.url)),
     featworker: "node_modules/splat.js/src/sfm/featworker.js",
     pairworker: "node_modules/splat.js/src/sfm/pairworker.js",
   },

@@ -10,11 +10,11 @@ import models from "@/modules/studio/reconstruction/models.json";
 import { Fusion, normalize, lens, windows } from "@/modules/studio/reconstruction/geometry";
 import { encodeSplats } from "@/modules/studio/reconstruction/encode";
 import { reviewedDraft, eraseArea } from "@/modules/studio/reconstruction/review";
-import { MAX_TRIANGLES, validateMap, validateSplatBytes } from "@/modules/maps/schema";
-import { resolveMapGeometry } from "@/modules/maps/geometry";
+import { MAX_TRIANGLES, validateMap, validateSplatBytes } from "@flyground/editor/modules/maps/schema";
+import { resolveMapGeometry } from "@flyground/editor/modules/maps/geometry";
 import { blank } from "@/modules/studio/drafts";
-import { course } from "@/modules/studio/project";
-import { raceDefinition } from "@/modules/studio/race";
+import { course } from "@flyground/editor/modules/studio/project";
+import { raceDefinition } from "@flyground/editor/modules/studio/race";
 
 const desktop = plans({ compact: false, fast: true, binding: 1e9 });
 describe("local reconstruction budgets", () => {

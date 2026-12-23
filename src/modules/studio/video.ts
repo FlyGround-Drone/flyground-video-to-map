@@ -7,7 +7,7 @@ import {
   type ScanRequest,
 } from "./reconstruction/profiles";
 import { clipRange, keyframes, score, type Sample } from "./reconstruction/selection";
-import { meshSchema, validateSplatBytes } from "../maps/schema";
+import { meshSchema, validateSplatBytes } from "@flyground/editor/modules/maps/schema";
 
 type Adapter = {
   limits: { maxStorageBufferBindingSize: number; maxStorageBuffersPerShaderStage: number };
