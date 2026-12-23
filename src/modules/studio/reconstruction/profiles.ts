@@ -1,4 +1,4 @@
-import type { MapManifest } from "../../maps/contracts";
+import type { MapManifest } from "@flyground/editor/modules/maps/contracts";
 
 import models from "./models.json";
 export const cacheName = "flyground-da3-v1";

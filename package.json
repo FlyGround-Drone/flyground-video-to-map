@@ -19,7 +19,7 @@
     "build:worker": "node scripts/build-worker.mjs",
     "licenses": "node scripts/license-inventory.mjs",
     "upstream": "node scripts/upstream.mjs",
-    "check": "node scripts/check-distribution.mjs && npm run upstream && npm run typecheck && npm run lint && npm test"
+    "check": "npm run upstream && node scripts/check-distribution.mjs && npm run typecheck && npm run lint && npm test"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.15",

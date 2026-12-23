@@ -1,14 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { startTest } from "@/platform/flight";
 import { ArrowLeft, ArrowRight, Check, Hand, Play, Undo2 } from "lucide-react";
-import { transformPoint } from "@/modules/maps/geometry";
-import { validateMap } from "@/modules/maps/schema";
+import { transformPoint } from "@flyground/editor/modules/maps/geometry";
+import { validateMap } from "@flyground/editor/modules/maps/schema";
 import { remember, type Draft } from "@/modules/studio/drafts";
-import { distance, eraseArea, reviewedDraft } from "@/modules/studio/reconstruction/review";
-import type { Vec3 } from "@/modules/maps/contracts";
-import type { TestSession } from "./flight";
-import { Field } from "./fields";
-import { useWords, type Word } from "./words";
+import { distance, eraseArea, reviewedDraft } from "../../modules/studio/reconstruction/review";
+import type { Vec3 } from "@flyground/editor/modules/maps/contracts";
+import type { TestSession } from "@flyground/editor/components/studio/flight";
+import { Field } from "@flyground/editor/components/studio/fields";
+import { useWords, type Word } from "@flyground/editor/components/studio/words";
 import ScanView, { type PickTool } from "./scan-view";
 
 

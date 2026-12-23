@@ -28,6 +28,7 @@ Use Node 22 and npm 11.6.0. A `devenv.nix` shell is included.
 
 ```sh
 npx --yes npm@11.6.0 ci
+npm run upstream
 npm run dev
 ```
 
@@ -41,7 +42,9 @@ npx playwright install chrome
 npm run test:browser
 ```
 
-[Open an issue](https://github.com/FlyGround-Drone/flyground-video-to-map/issues) or read [Contributing](CONTRIBUTING.md) to submit changes. `npm run upstream` verifies the source snapshots without accessing other repositories.
+[Open an issue](https://github.com/FlyGround-Drone/flyground-video-to-map/issues) or read [Contributing](CONTRIBUTING.md) to submit changes.
+
+The editor supplies the project format and shared controls. `npm run upstream` installs and verifies the exact sources in `upstream.lock.json` under the ignored `packages/` directory.
 
 [Simulator](https://github.com/FlyGround-Drone/flyground-app) · [3D editor](https://github.com/FlyGround-Drone/flyground-map-editor) · [Video to map](https://github.com/FlyGround-Drone/flyground-video-to-map)
 

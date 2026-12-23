@@ -7,5 +7,5 @@ Read the installed Next.js documentation before changing routing or builds.
 Keep files local. Avoid telemetry, identity providers, remote databases and hosted assets.
 Preserve existing behavior, CSS, keyboard and touch access, and English, French and Spanish messages.
 Cover unsupported hardware, cancellation, local recovery and portable export. Keep the CPU and GPU budgets and verify weight digests.
-Treat `upstream.lock.json` as generated. Edit the owning repository and update pins using the documented sync command.
+Run `npm run upstream` after installation or pin changes. Treat packages/, dependencies/ and upstream.lock.json as generated. Change shared files in the owning project first.
 Validate with `npm run check`, `npm run build` and `npm run test:browser`.

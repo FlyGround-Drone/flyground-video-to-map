@@ -2,12 +2,12 @@ import { Canvas, useThree } from "@react-three/fiber";
 import { useState, useEffect, useMemo, useCallback } from "react";
 import * as T from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
-import { alignmentQuaternion, transformPoint } from "@/modules/maps/geometry";
-import { enuToView } from "@/modules/sim/math";
-import type { Vec3, CollisionMesh } from "@/modules/maps/contracts";
+import { alignmentQuaternion, transformPoint } from "@flyground/editor/modules/maps/geometry";
+import { enuToView } from "@flyground/editor/modules/sim/math";
+import type { Vec3, CollisionMesh } from "@flyground/editor/modules/maps/contracts";
 import type { Draft } from "@/modules/studio/drafts";
-import Spark from "@/modules/render/spark-scene";
-import { useWords } from "./words";
+import Spark from "@flyground/editor/modules/render/spark-scene";
+import { useWords } from "@flyground/editor/components/studio/words";
 
 export type PickTool = "orbit" | "measure" | "floor" | "erase" | "spawn";
 type Props = {
