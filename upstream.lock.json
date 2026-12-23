@@ -1,6 +1,6 @@
 {
   "flyground-map-editor": {
-    "commit": "a1dd89122d8099a187a7c062d0679060cf4b7ac3",
+    "commit": "97d138f164c31b469afd93136ea810aae552987b",
     "groups": [
       "formats",
       "ui",
@@ -8,6 +8,6 @@
       "standalone"
     ],
     "sha256": "3c78963c356770dee00aaabdfd5f5be4ad3339c2778c6e0f476cdcd35f927c09",
-    "archive": "d948a0261053d853aa2a6248aa3bae96ab76fde0d07ff4c4398e5d41fe7bcc10"
+    "archive": "acb26a59df7077fe92541314da18a814fbe7ea5011430d632982d1715e960bb6"
   }
 }
